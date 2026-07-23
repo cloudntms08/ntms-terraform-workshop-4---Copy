@@ -15,7 +15,7 @@ variable "project" {
 
 variable "admin_username" {
   type    = string
-  default = "vmadmin"
+  default = "useradmin"
 }
 
 variable "vm_count" {
